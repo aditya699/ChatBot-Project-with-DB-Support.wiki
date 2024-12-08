@@ -1,0 +1,3 @@
+**Developer comments-**
+
+1.Implementing tools in LangChain doesn't seem straightforward, making it challenging to handle even basic chat interactions (like using a while loop). Sometimes, the tool gets called unnecessarily. (This isn't a criticism of LangChain—such issues are common when working with highly abstracted features.) However, if I can get the LangChain tool implementation right, scaling it for other LLMs would become significantly easier.
